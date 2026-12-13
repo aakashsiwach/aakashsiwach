@@ -172,7 +172,7 @@ Ask *"What breaks if I change the `Owner` entity?"* or *"Which services call `/o
 ## Activity &amp; Connect
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=aakashsiwach&theme=tokyonight&background=0b1220&border=1e293b&ring=22d3ee&fire=a78bfa&currStreakLabel=22d3ee&sideLabels=cbd5e1&dates=94a3b8" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=aakashsiwach&theme=tokyonight&background=0b1220&border=1e293b&ring=22d3ee&fire=a78bfa&currStreakLabel=22d3ee&sideLabels=cbd5e1&dates=94a3b8&hide_current_streak=true&hide_longest_streak=true&card_width=200" alt="GitHub streak" />
 </p>
 
 <p align="center">
